@@ -63,11 +63,11 @@
     },
     {
       "id": "iatl-neurosymbolic-2026",
-      "type": "conference",
+      "type": "workshop",
       "title": "A Neurosymbolic Approach for Landslide Risk Assessment",
       "authors": ["Andrea Capone", "Aniello Murano"],
       "year": "2026",
-      "venue": "ITAL-IA 2026 • Conference",
+      "venue": "ITAL-IA 2026 • Workshop",
       "link": {
         "label": "CEUR-WS",
         "url": "https://ceur-ws.org/Vol-4364/paper53.pdf"
